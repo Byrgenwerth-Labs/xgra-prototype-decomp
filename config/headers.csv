@@ -1,0 +1,147 @@
+header,line,name,prototype,copies,size,address
+Libraries/ANIM/inc/anim_internal_ps2.h,104,AnimMulLoadMat,void AnimMulLoadMat(sMat44 *pMat),1,52,0x001CE760
+Libraries/ANIM/inc/anim_internal_ps2.h,123,AnimMulLoadPar,void AnimMulLoadPar(sMat44 *pMat),1,52,0x001CE798
+Libraries/ANIM/inc/anim_internal_ps2.h,142,AnimMul,"void AnimMul(sAnimSkinVertPos *pSkinVert, sVec4 *pPosF, sVec4 *pNormF)",1,92,0x001CE7D0
+Libraries/ANIM/inc/anim_internal_ps2.h,197,AnimBlend,"void AnimBlend(sAnimSkinVertPos *pSkinVert, sVec4 *pPosF, sVec4 *pNormF)",1,148,0x001CE830
+Libraries/Collision/inc/collision.h,243,Col_GetNormPrincipalPlane,"void Col_GetNormPrincipalPlane(sVec3 *pNorm, u32 *a0, u32 *a1, u32 *a2)",1,324,0x001FA330
+Libraries/Collision/inc/collision.h,291,Col_ProjectTriOnPrincipalPlane,"void Col_ProjectTriOnPrincipalPlane(sVec3 *pTriVerts3D, u32 a0, u32 a1, sVec2 *pTriVerts2D)",1,140,0x001FA478
+Libraries/INPUT/inc/input.h,433,InputPadIsPresent,bool InputPadIsPresent(int padNo),1,148,0x001C0958
+Libraries/INPUT/inc/input.h,439,InputPadIsButtonHeld,"bool InputPadIsButtonHeld(int padNo, eInputPadButton button)",7,220,0x00102DA8
+Libraries/INPUT/inc/input.h,453,InputPadIsButtonHit,"bool InputPadIsButtonHit(int padNo, eInputPadButton button)",6,236,0x001108A8
+Libraries/INPUT/inc/input.h,475,InputPadGetStick1X,s8 InputPadGetStick1X(int padNo),4,144,0x00102E88
+Libraries/INPUT/inc/input.h,481,InputPadGetStick1Y,s8 InputPadGetStick1Y(int padNo),4,144,0x00102F18
+Libraries/INPUT/inc/input.h,487,InputPadGetStick2X,s8 InputPadGetStick2X(int padNo),2,144,0x00102FA8
+Libraries/INPUT/inc/input.h,493,InputPadGetStick2Y,s8 InputPadGetStick2Y(int padNo),2,144,0x00103038
+Libraries/INPUT/inc/input.h,499,InputPadGetStick,"s8 InputPadGetStick(int padNo, int stick, int axis)",1,328,0x00107D60
+Libraries/INPUT/inc/input.h,507,InputPadGetButtonAnalogue,"u8 InputPadGetButtonAnalogue(int padNo, eInputPadButton button)",2,216,0x00107EA8
+Libraries/MATHS/inc/maths.h,129,Math_FToLTrunc,u32 Math_FToLTrunc(f32 f),1,80,0x001D2C78
+Libraries/MATHS/inc/maths.h,134,Math_Fabs,f32 Math_Fabs(f32 param),2,52,0x0012E5A0
+Libraries/MATHS/inc/maths.h,143,Math_Sqrt,f32 Math_Sqrt(f32 f),26,148,0x00103270
+Libraries/MATHS/inc/maths.h,160,Math_Inv,f32 Math_Inv(f32 f),15,148,0x00103308
+Libraries/MATHS/inc/maths.h,170,Math_Sqr,f32 Math_Sqr(f32 f),1,52,0x00143238
+Libraries/MATHS/inc/mathtrig.h,166,Math_Sin,float Math_Sin(tAngle ang),5,120,0x001165A0
+Libraries/MATHS/inc/mathtrig.h,171,Math_Cos,float Math_Cos(tAngle ang),5,120,0x00116618
+Libraries/MATHS/inc/mathtrig.h,191,Math_ArcTan,tAngle Math_ArcTan(float i),1,128,0x00152950
+Libraries/MATHS/inc/plane.h,112,PlaneDistToPoint,"f32 PlaneDistToPoint(sPlane *pPlane, sVec3 *pPoint)",1,204,0x001C9938
+Libraries/MATHS/inc/plane.h,119,PlaneTransform,"void PlaneTransform(sPlane *pPlane, sMat33 *pRot, sVec3 *pVec)",1,388,0x001C9110
+Libraries/MATHS/inc/plane.h,147,PlaneIntersectAABB,"eIntersectEnum PlaneIntersectAABB(sPlane *pPlane, sVec3 *pMinV, sVec3 *pMaxV)",1,840,0x001C9298
+Libraries/MATHS/inc/qtn.h,204,Qtn_Set,"void Qtn_Set(sQtn *q, f32 w, f32 x, f32 y, f32 z)",1,68,0x001D30B8
+Libraries/MATHS/inc/qtn.h,249,Qtn_Mult,"void Qtn_Mult(sQtn *q, sQtn *q1, sQtn *q2)",1,204,0x001D3100
+Libraries/MATHS/inc/qtn.h,288,Qtn_Dot,"f32 Qtn_Dot(sQtn *q1, sQtn *q2)",3,112,0x00165540
+Libraries/MATHS/inc/qtn.h,299,Qtn_RotPoint,"void Qtn_RotPoint(sVec3 *res_p, sVec3 *p, sQtn *q)",1,432,0x001D31D0
+Libraries/MATHS/inc/qtn.h,354,Qtn_FromMat,"void Qtn_FromMat(sQtn *q, sMat33 *mat_p)",3,980,0x00164530
+Libraries/MATHS/inc/qtn.h,472,Qtn_ToMat,"void Qtn_ToMat(sMat33 *mat_p, sQtn *q)",3,428,0x00164908
+Libraries/MATHS/inc/qtn.h,709,Qtn_Slerp,"void Qtn_Slerp(sQtn *q, sQtn *q1, sQtn *q2, f32 t)",3,580,0x00164AB8
+Libraries/MATHS/inc/vecmat.h,519,Vec3_Zero,void Vec3_Zero(sVec3 *pV),2,48,0x00143270
+Libraries/MATHS/inc/vecmat.h,526,Vec3_Set,"void Vec3_Set(sVec3 *pV, f32 x, f32 y, f32 z)",15,60,0x0010DB78
+Libraries/MATHS/inc/vecmat.h,533,Vec3_Copy,"void Vec3_Copy(sVec3 *pDst, sVec3 *pSrc)",18,72,0x00102578
+Libraries/MATHS/inc/vecmat.h,539,Vec3_Dot,"f32 Vec3_Dot(sVec3 *pV1, sVec3 *pV2)",13,96,0x00105B88
+Libraries/MATHS/inc/vecmat.h,550,Vec3_Cross,"void Vec3_Cross(sVec3 *pDst, sVec3 *pV1, sVec3 *pV2)",13,172,0x001025C0
+Libraries/MATHS/inc/vecmat.h,576,Vec3_Add,"void Vec3_Add(sVec3 *pDst, sVec3 *pV1, sVec3 *pV2)",14,92,0x00102670
+Libraries/MATHS/inc/vecmat.h,583,Vec3_Sub,"void Vec3_Sub(sVec3 *pDst, sVec3 *pV1, sVec3 *pV2)",21,92,0x001026D0
+Libraries/MATHS/inc/vecmat.h,590,Vec3_AddEq,"void Vec3_AddEq(sVec3 *pDst, sVec3 *pV1)",8,88,0x00102730
+Libraries/MATHS/inc/vecmat.h,597,Vec3_SubEq,"void Vec3_SubEq(sVec3 *pDst, sVec3 *pV1)",2,88,0x00152C28
+Libraries/MATHS/inc/vecmat.h,604,Vec3_Scale,"void Vec3_Scale(sVec3 *pDst, f32 s)",20,76,0x00102788
+Libraries/MATHS/inc/vecmat.h,611,Vec3_ScaleAdd,"void Vec3_ScaleAdd(sVec3 *pDst, sVec3 *pSrc, f32 s)",3,104,0x00124AC8
+Libraries/MATHS/inc/vecmat.h,618,Vec3_ScaleCopy,"void Vec3_ScaleCopy(sVec3 *pDst, sVec3 *pV1, f32 s)",8,80,0x00124B30
+Libraries/MATHS/inc/vecmat.h,626,Vec3_Norm,f32 Vec3_Norm(sVec3 *pVec),1,184,0x00162108
+Libraries/MATHS/inc/vecmat.h,638,Vec3_Distance,"f32 Vec3_Distance(sVec3 *pVecA, sVec3 *pVecB)",5,172,0x0010DDF8
+Libraries/MATHS/inc/vecmat.h,649,Vec3_SquareDistance,"f32 Vec3_SquareDistance(sVec3 *pVecA, sVec3 *pVecB)",1,108,0x001DBFF8
+Libraries/MATHS/inc/vecmat.h,660,Vec3_Len,f32 Vec3_Len(sVec3 *pVec),20,124,0x001027D8
+Libraries/MATHS/inc/vecmat.h,671,Vec3_LenAcc,f32 Vec3_LenAcc(sVec3 *pVec),2,124,0x0012EE90
+Libraries/MATHS/inc/vecmat.h,676,Vec3_LenSquared,f32 Vec3_LenSquared(sVec3 *pVec),6,92,0x0010DD98
+Libraries/MATHS/inc/vecmat.h,681,Vec3_Mul,"void Vec3_Mul(sVec3 *pDst, sVec3 *pV1, sVec3 *pV2)",1,92,0x001FA0F0
+Libraries/MATHS/inc/vecmat.h,696,Vec3_Neg,void Vec3_Neg(sVec3 *pV),1,72,0x00124EB0
+Libraries/MATHS/inc/vecmat.h,703,Vec3_Normalise,void Vec3_Normalise(sVec3 *pV),15,124,0x00102858
+Libraries/MATHS/inc/vecmat.h,715,Vec3_NormaliseAcc,void Vec3_NormaliseAcc(sVec3 *pV),1,128,0x00143838
+Libraries/MATHS/inc/vecmat.h,727,Vec3_NormCopy,"void Vec3_NormCopy(sVec3 *pDst, sVec3 *pV1)",4,140,0x001438B8
+Libraries/MATHS/inc/vecmat.h,740,Vec3_MulMat,"void Vec3_MulMat(sVec3 *pDst, sVec3 *pV1, sMat33 *pMat)",11,220,0x001028D8
+Libraries/MATHS/inc/vecmat.h,749,Vec3_MulMat43,"void Vec3_MulMat43(sVec3 *pDst, sVec3 *pV1, sMat43 *pMat)",3,244,0x00143AD8
+Libraries/MATHS/inc/vecmat.h,758,Vec3_MulMat44,"void Vec3_MulMat44(sVec3 *pDst, sVec3 *pV1, sMat44 *pMat)",1,244,0x001C5EB8
+Libraries/MATHS/inc/vecmat.h,767,Vec3_MulMatTransp,"void Vec3_MulMatTransp(sVec3 *pDst, sVec3 *pV1, sMat33 *pMat)",5,220,0x001029B8
+Libraries/MATHS/inc/vecmat.h,836,Vec3_Eq,"bool Vec3_Eq(sVec3 *pVec1, sVec3 *pVec2)",1,128,0x001623B0
+Libraries/MATHS/inc/vecmat.h,841,Vec3_AlmostEq,"bool Vec3_AlmostEq(sVec3 *pVec1, sVec3 *pVec2, f32 tolerance)",1,396,0x00162430
+Libraries/MATHS/inc/vecmat.h,1001,Vec2_Copy,"void Vec2_Copy(sVec2 *pDst, sVec2 *pSrc)",1,64,0x00143BD0
+Libraries/MATHS/inc/vecmat.h,1007,Vec2_Dot,"f32 Vec2_Dot(sVec2 *pV1, sVec2 *pV2)",1,80,0x00143C10
+Libraries/MATHS/inc/vecmat.h,1012,Vec2_Cross,"f32 Vec2_Cross(sVec2 *pV1, sVec2 *pV2)",1,80,0x001C5FB0
+Libraries/MATHS/inc/vecmat.h,1024,Vec2_Sub,"void Vec2_Sub(sVec2 *pDst, sVec2 *pV1, sVec2 *pV2)",3,76,0x00143C60
+Libraries/MATHS/inc/vecmat.h,1030,Vec2_AddEq,"void Vec2_AddEq(sVec2 *pDst, sVec2 *pV1)",1,72,0x00143CB0
+Libraries/MATHS/inc/vecmat.h,1042,Vec2_Scale,"void Vec2_Scale(sVec2 *pDst, f32 s)",1,64,0x00143CF8
+Libraries/MATHS/inc/vecmat.h,1070,Vec2_Len,f32 Vec2_Len(sVec2 *pVec),1,108,0x00144978
+Libraries/MATHS/inc/vecmat.h,1080,Vec2_LenSquared,f32 Vec2_LenSquared(sVec2 *pVec),1,76,0x00143D38
+Libraries/MATHS/inc/vecmat.h,1091,Vec2_Normalise,void Vec2_Normalise(sVec2 *pV),1,124,0x00143D88
+Libraries/MATHS/inc/vecmat.h,1319,Vec4_MulMat,"void Vec4_MulMat(sVec4 *pDst, sVec4 *pV1, sMat44 *pMat)",1,340,0x00143E08
+Libraries/MATHS/inc/vecmat.h,1353,Mat33_SetFromVec3,"void Mat33_SetFromVec3(sMat33 *pMat, sVec3 *pVecX, sVec3 *pVecY, sVec3 *pVecZ)",2,144,0x001625C0
+Libraries/MATHS/inc/vecmat.h,1367,Mat33_SetIdentity,void Mat33_SetIdentity(sMat33 *pMat),7,108,0x0010E068
+Libraries/MATHS/inc/vecmat.h,1394,Mat33_Copy,"void Mat33_Copy(sMat33 *pDst, sMat33 *pSrc)",6,112,0x00102A98
+Libraries/MATHS/inc/vecmat.h,1401,Mat33_CopyTransp,"void Mat33_CopyTransp(sMat33 *pDst, sMat33 *pSrc)",1,112,0x001EA098
+Libraries/MATHS/inc/vecmat.h,1408,Mat33_CopyInverse,"void Mat33_CopyInverse(sMat33 *pDst, sMat33 *pSrc)",2,240,0x00152FB0
+Libraries/MATHS/inc/vecmat.h,1417,Mat33_Det,f32 Mat33_Det(sMat33 *pMat),77,164,0x00100100
+Libraries/MATHS/inc/vecmat.h,1472,Mat33_Transpose,void Mat33_Transpose(sMat33 *pDst),4,108,0x0012E7E0
+Libraries/MATHS/inc/vecmat.h,1508,Mat33_SetRotXFloat,"void Mat33_SetRotXFloat(sMat33 *pMat, f32 ang)",1,164,0x0010E298
+Libraries/MATHS/inc/vecmat.h,1526,Mat33_SetRotY,"void Mat33_SetRotY(sMat33 *pMat, tAngle ang)",1,172,0x001260D8
+Libraries/MATHS/inc/vecmat.h,1544,Mat33_SetRotYFloat,"void Mat33_SetRotYFloat(sMat33 *pMat, f32 ang)",1,164,0x00124EF8
+Libraries/MATHS/inc/vecmat.h,1580,Mat33_SetRotZFloat,"void Mat33_SetRotZFloat(sMat33 *pMat, f32 ang)",1,164,0x00124FA0
+Libraries/MATHS/inc/vecmat.h,1646,Mat33_SetRotXYZ,"void Mat33_SetRotXYZ(sMat33 *pMat, tAngle x, tAngle y, tAngle z)",4,484,0x00116088
+Libraries/MATHS/inc/vecmat.h,1670,Mat33_SetRotYXZFloat,"void Mat33_SetRotYXZFloat(sMat33 *pMat, f32 x, f32 y, f32 z)",2,424,0x00102B08
+Libraries/MATHS/inc/vecmat.h,1718,Mat33_SetRotXYZFloat,"void Mat33_SetRotXYZFloat(sMat33 *pMat, f32 x, f32 y, f32 z)",2,428,0x001626C0
+Libraries/MATHS/inc/vecmat.h,1743,Mat33_Rot,"void Mat33_Rot(sMat33 *pMat, sVec3 *v, tAngle ang)",1,448,0x0015A2F0
+Libraries/MATHS/inc/vecmat.h,1774,Mat33_ToEulerAcc,"void Mat33_ToEulerAcc(f32 *x, f32 *y, f32 *z, sMat33 *mat)",1,244,0x00102CB0
+Libraries/MATHS/inc/vecmat.h,1813,Mat33_Mul,"void Mat33_Mul(sMat33 *pDst, sMat33 *pMat1, sMat33 *pMat2)",9,332,0x0010E0D8
+Libraries/MATHS/inc/vecmat.h,1891,Mat33_MulTranspRight,"void Mat33_MulTranspRight(sMat33 *pDst, sMat33 *pMat1, sMat33 *pMat2)",1,476,0x001FA150
+Libraries/MATHS/inc/vecmat.h,2026,Mat33_SetWithBasisVectors,"void Mat33_SetWithBasisVectors(sMat33 *pMat, sVec3 *pBasisX, sVec3 *pBasisY, sVec3 *pBasisZ)",4,120,0x00144648
+Libraries/MATHS/inc/vecmat.h,2094,Mat44_Mul,"void Mat44_Mul(sMat44 *pDst, sMat44 *pM1, sMat44 *pM2)",2,1204,0x00144190
+Libraries/MATHS/inc/vecmat.h,2132,Mat44_SetIdentity,void Mat44_SetIdentity(sMat44 *pMat),1,148,0x001CCD38
+Libraries/MATHS/inc/vecmat.h,2197,Mat44_SetFromMat33,"void Mat44_SetFromMat33(sMat44 *pDst, sMat33 *pMat)",3,112,0x0010E228
+Libraries/RES/inc/res.h,327,ResIsStreamLoaded,bool ResIsStreamLoaded(void *pPointer),2,72,0x0010E340
+Libraries/UTILITY/inc/utility.h,82,PerfMonInit,void PerfMonInit(sPerfMon *pPerfMon),1,88,0x001B6C70
+Libraries/X/inc/x.h,706,XTimeBarStart,void XTimeBarStart(u32 bar),1,36,0x00184880
+Libraries/X/inc/x.h,714,XTimeBarEnd,void XTimeBarEnd(u32 bar),1,36,0x001848A8
+Libraries/X/inc/xdma_ps2.inl,105,XDMAVIF1DisablePath3,void XDMAVIF1DisablePath3(void),1,96,0x00195878
+Libraries/X/inc/xdma_ps2.inl,124,XDMASendData,void XDMASendData(eXDmaChannel channel),1,476,0x001954E8
+Libraries/X/inc/xdma_ps2.inl,183,XDMAAddCall,"void XDMAAddCall(eXDmaChannel channel, void *pPacket)",3,360,0x001848D0
+Libraries/X/inc/xdma_ps2.inl,203,XDMAAddRef,"void XDMAAddRef(eXDmaChannel channel, void *pPacket, u32 qwc)",2,432,0x00185E68
+Libraries/X/inc/xdma_ps2.inl,225,XDMAAddRefUnpack,"void XDMAAddRefUnpack(eXDmaChannel channel, void *pData, u32 qwc, u32 vuaddr, u32 format, u32 recvQwc)",1,436,0x00191490
+Libraries/X/inc/xdma_ps2.inl,245,XDMAAddRefDirect,"void XDMAAddRefDirect(eXDmaChannel channel, void *pData, u32 qwc)",3,440,0x00186018
+Libraries/X/inc/xdma_ps2.inl,267,XDMAAddFlush,void XDMAAddFlush(eXDmaChannel channel),1,340,0x001920C8
+Libraries/X/inc/xdma_ps2.inl,287,XDMAAddMSCAL,"void XDMAAddMSCAL(eXDmaChannel channel, void *pProg)",1,364,0x00191648
+Libraries/X/inc/xdma_ps2.inl,307,XDMAAddMSCNT,void XDMAAddMSCNT(eXDmaChannel channel),1,344,0x001917B8
+Libraries/X/inc/xdma_ps2.inl,347,XDMALoadProg,"void XDMALoadProg(eXDmaChannel channel, u32 *pProg)",1,116,0x00191910
+Libraries/X/inc/xdma_ps2.inl,361,XDMAIsLoaded,"s32 XDMAIsLoaded(eXDmaChannel channel, u32 *pProg)",1,92,0x00191988
+Libraries/X/inc/xdma_ps2.inl,375,XTexBitCount,s32 XTexBitCount(s32 wd),3,88,0x001861D0
+Libraries/X/inc/xlibvu0_ps2.inl,49,XVu0ApplyMatrix,"void XVu0ApplyMatrix(float *v0, float (*m0)[4], float *v1)",1,84,0x00186DC0
+Libraries/X/inc/xlibvu0_ps2.inl,85,XVu0MulMatrix,"void XVu0MulMatrix(float (*m0)[4], float (*m1)[4], float (*m2)[4])",3,156,0x00190E30
+Libraries/X/inc/xlibvu0_ps2.inl,129,XVu0TranslateMatrix,"void XVu0TranslateMatrix(float (*m0)[4], float *v0)",1,80,0x00194000
+Libraries/X/inc/xlibvu0_ps2.inl,150,XVu0MulMatrixNoTrans,"void XVu0MulMatrixNoTrans(float (*m0)[4], float (*m1)[4], float (*m2)[4])",1,136,0x00190ED0
+Libraries/X/inc/xlibvu0_ps2.inl,191,XVu0MulMatrixNegY,"void XVu0MulMatrixNegY(float (*m0)[4], float (*m1)[4], float (*m2)[4])",1,176,0x00190F58
+Libraries/X/inc/xlibvu0_ps2.inl,315,XVu0Normalize,"void XVu0Normalize(float *v0, float *v1)",1,92,0x00191E18
+Libraries/X/inc/xlibvu0_ps2.inl,375,XVu0TransposeMatrix,"void XVu0TransposeMatrix(float (*m0)[4], float (*m1)[4])",1,104,0x00191E78
+Libraries/X/inc/xlibvu0_ps2.inl,590,XVu0SubVector,"void XVu0SubVector(float *v0, float *v1, float *v2)",1,60,0x00191008
+Libraries/X/inc/xlibvu0_ps2.inl,643,XVu0ScaleVector,"void XVu0ScaleVector(float *v0, float *v1, float t)",1,64,0x00191048
+Libraries/X/inc/xlibvu0_ps2.inl,703,XVu0CopyVector,"void XVu0CopyVector(float *v0, float *v1)",1,48,0x00191EE0
+Libraries/X/inc/xlibvu0_ps2.inl,728,XVu0CopyMatrix,"void XVu0CopyMatrix(float (*m0)[4], float (*m1)[4])",3,72,0x00191088
+Libraries/X/inc/xlibvu0_ps2.inl,744,XVu0CopyMatrixNegY,"void XVu0CopyMatrixNegY(float (*m0)[4], float (*m1)[4])",1,88,0x001910D0
+Libraries/X/inc/xlibvu0_ps2.inl,779,XVu0FTOI4Vector,"void XVu0FTOI4Vector(int *v0, float *v1)",1,52,0x00186E18
+Libraries/X/inc/xlibvu0_ps2.inl,878,XVu0UnitMatrix,void XVu0UnitMatrix(float (*m0)[4]),3,64,0x00191128
+Libraries/X/inc/xlibvu0_ps2.inl,1284,XVu0NormalLightMatrix,"void XVu0NormalLightMatrix(float (*m)[4], float *l0, float *l1, float *l2)",1,268,0x00191168
+Libraries/X/inc/xlibvu0_ps2.inl,1322,XVu0LightColorMatrix,"void XVu0LightColorMatrix(float (*m)[4], float *c0, float *c1, float *c2, float *a)",1,176,0x00191278
+XG4/CODE/MAIN/inc/camera.h,330,QCameraSetRect,"void QCameraSetRect(u32 camera, sGameCameraRect *pRect)",1,152,0x0011EF38
+XG4/CODE/MAIN/inc/veffect.h,554,VeffectRandom,"f32 VeffectRandom(f32 min, f32 max)",2,228,0x001446C0
+XG4/CODE/MAIN/inc/xai.h,661,XAINodeGetFlaggedNode,sAINode *XAINodeGetFlaggedNode(int flags),1,340,0x00162870
+XG4/CODE/MAIN/inc/xg4camera.h,354,XG4CameraGetPos,sVec3 *XG4CameraGetPos(u32 camera),9,68,0x001033A0
+XG4/CODE/MAIN/inc/xg4camera.h,359,XG4CameraGetMatrix,sMat33 *XG4CameraGetMatrix(u32 camera),6,68,0x001033E8
+XG4/CODE/MAIN/inc/xg4camera.h,364,XG4CameraGetVelocity,sVec3 *XG4CameraGetVelocity(u32 camera),1,68,0x0012E8E0
+XG4/CODE/MAIN/inc/xg4camera.h,374,XG4CameraGetFOV,f32 XG4CameraGetFOV(u32 camera),1,72,0x001C84F8
+XG4/CODE/MAIN/inc/xg4camera.h,379,XG4CameraGetAspectRatio,f32 XG4CameraGetAspectRatio(u32 camera),1,72,0x001C8540
+XG4/CODE/MAIN/inc/xg4camera.h,384,XG4CameraActive,bool XG4CameraActive(u32 camera),1,76,0x001C8670
+XG4/CODE/MAIN/inc/xg4camera.h,394,XG4CameraSetPos,"void XG4CameraSetPos(u32 camera, sVec3 *pPos)",1,100,0x001164A0
+XG4/CODE/MAIN/inc/xg4camera.h,399,XG4CameraSetMatrix,"void XG4CameraSetMatrix(u32 camera, sMat33 *pMatrix)",1,104,0x00103430
+XG4/CODE/MAIN/inc/xg4camera.h,419,XG4CameraSetActive,"void XG4CameraSetActive(u32 camera, bool bActive)",1,168,0x0011F418
+XG4/CODE/MAIN/inc/xg4camera.h,431,XG4CameraSetMode,"void XG4CameraSetMode(u32 camera, enum eXG4CameraMode mode, int value, sVec3 *pPos, sMat33 *pMat)",2,640,0x0011EFD0
+XG4/CODE/MAIN/inc/xg4camera.h,466,InputDeadzoneS8,s8 InputDeadzoneS8(s8 input),1,180,0x001030C8
+XG4/CODE/MAIN/inc/xg4camera.h,502,XG4CameraGetCycle,s32 XG4CameraGetCycle(u32 camera),1,72,0x00164F80
+XG4/CODE/MAIN/inc/xg4camera.h,513,CameraGetPos,sVec3 *CameraGetPos(u32 camera),6,80,0x00103180
+XG4/CODE/MAIN/inc/xg4camera.h,518,CameraGetMatrix,sMat33 *CameraGetMatrix(u32 camera),4,80,0x001031D0
+XG4/CODE/MAIN/inc/xg4camera.h,538,CameraActive,bool CameraActive(u32 camera),1,80,0x001C8588
+XG4/CODE/MAIN/inc/xg4camera.h,559,CameraSetMatrix,"void CameraSetMatrix(u32 camera, sMat33 *pMatrix)",1,80,0x00103220
+XG4/CODE/MAIN/inc/xg4camera.h,582,CameraSetActive,"void CameraSetActive(u32 camera, bool bActive)",1,80,0x0011F2F0
