@@ -1,7 +1,7 @@
 # XGRA decompilation (prototype, September 2002)
 
 A byte-matching decompilation of **XGRA: Extreme G Racing Association**, PlayStation 2, a prototype of 2002-09-23 with the executable `SLES_000.00`.
-It was built unoptimised and with its debug info, so types, names, source files and lines are the originals. The game that was sold is optimised and isn't covered.
+It was built unoptimised and with its debug info, so types, names, source files and lines are the originals. The game that was sold is optimised; its [American release](https://github.com/lemiur/xgra-usa-decomp) has a decompilation of its own, which started from this source.
 
 **Progress: 2,239 of 2,250 functions** of the game's own code compile to the original's bytes, 97.92% of 970,160 bytes. Four more are identical, too, but were assembly in the original and are counted apart.
 Seven are missing: `notes/open/` has the best version of each, with what differs. 84 of the 101 files are complete, constants included.
