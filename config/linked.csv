@@ -1,0 +1,102 @@
+file,bytes,linked,why
+Libraries/ANIM/src/Anim_obj.c,1316,no,.rodata: its place is not known
+Libraries/ANIM/src/anim.c,19984,yes,
+Libraries/ANIM/src/anim_render_ps2.c,2644,yes,
+Libraries/CardSlot/Src/cardslot.c,5720,yes,
+Libraries/Collision/Src/Collision.c,40480,no,.sdata: 4 of 4 words differ; .text: 1687 of 10162 words differ
+Libraries/Console/src/Console.c,5420,yes,
+Libraries/DEBUG/src/debug.c,896,no,.sdata: 4 of 4 words differ; .text: 12 of 228 words differ
+Libraries/FM/Src/fm.c,4840,yes,
+Libraries/FMV/PS2/src/Fmv_ps2.c,6284,yes,
+Libraries/FMV/PS2/src/audiodec.c,4232,yes,
+Libraries/FMV/PS2/src/ldimage.c,2184,yes,
+Libraries/FMV/PS2/src/strfile.c,588,yes,
+Libraries/FMV/src/Fmv.c,2716,no,.text: 2 of 686 words differ
+Libraries/FeckLib/src/FeckEd.c,10068,no,.rodata: 78 of 120 words differ; .text: 5 of 2534 words differ
+Libraries/FeckLib/src/FeckLib.c,14208,no,.rodata: 90 of 144 words differ; .sdata: 3 of 10 words differ; .text: 47 of 3580 words differ
+Libraries/FeckLib/src/FeckLibInput.c,2824,no,.rodata: 43 of 108 words differ; .text: 4 of 710 words differ
+Libraries/FeckLib/src/FeckLibRender.c,23020,no,.rodata: 63 of 100 words differ; .text: 5 of 5774 words differ
+Libraries/FeckLib/src/FeckLibRes.c,2368,no,.rodata: 43 of 110 words differ
+Libraries/FeckLib/src/FeckLibScriptFn.c,8608,no,.rodata: 43 of 110 words differ
+Libraries/Font/src/Font.c,13604,yes,
+Libraries/Font/src/FontScriptFn.c,6348,yes,
+Libraries/INPUT/src/PadEffects.c,1428,yes,
+Libraries/INPUT/src/inputpad.c,6992,no,.rodata: 159 of 928 words differ; .text: overlaps another file
+Libraries/INPUT/src/inputpad_ps2.c,6032,no,.text: 4 of 1520 words differ
+Libraries/INPUT/src/keyboard_ps2.c,5584,no,.sdata: 1 of 3 words differ; .text: overlaps another file
+Libraries/INPUT/src/logitech_ps2.c,9280,no,.sdata: 5 of 6 words differ; .text: 3 of 2326 words differ
+Libraries/MATHS/src/plane.c,1564,yes,
+Libraries/MATHS/src/qtn.c,164,yes,
+Libraries/MEM/src/mem.c,37000,no,1 functions are not in its object
+Libraries/MEM/src/memfrag.c,5488,yes,
+Libraries/MEMCARD/Src/jis.c,1464,yes,
+Libraries/MEMCARD/Src/memcard_ps2.c,16688,yes,
+Libraries/PCfile/src/pcfile.c,244,yes,
+Libraries/PCfile/src/pcfile_ps2.c,1812,yes,
+Libraries/Particle/src/particle.c,58804,no,3 functions are not in its object
+Libraries/Particle/src/pedit.c,260,yes,
+Libraries/RES/Src/Res.c,14852,yes,
+Libraries/SCRIPT/Src/InputPadScriptFn.c,2160,no,.text: 2 of 548 words differ
+Libraries/SCRIPT/Src/Script.c,19572,yes,
+Libraries/SND/src/snd.c,2252,no,.rodata: its place is not known
+Libraries/STREAM/src/stream_ps2.c,5884,yes,
+Libraries/StringTable/src/StringTable.c,1856,yes,
+Libraries/StringTable/src/mbcs.c,2364,no,.rodata: 49 of 4682 words differ; .text: 9 of 594 words differ
+Libraries/UTILITY/src/Random.c,2068,yes,
+Libraries/UTILITY/src/gettime_ps2.c,864,no,.sdata: 1 of 1 words differ; .text: 5 of 218 words differ
+Libraries/X/src/XATXManager.c,2188,yes,
+Libraries/X/src/xarrays_ps2.c,5824,yes,
+Libraries/X/src/xcamera_ps2.c,3276,yes,
+Libraries/X/src/xdma_ps2.c,3220,no,.text: 247 of 808 words differ
+Libraries/X/src/xeffects.c,2452,yes,
+Libraries/X/src/xmain.c,432,no,.rodata: its place is not known
+Libraries/X/src/xmath_ps2.c,6480,yes,
+Libraries/X/src/xmem_ps2.c,1312,yes,
+Libraries/X/src/xrender_ps2.c,33108,no,1 functions are not in its object
+Libraries/X/src/xrenderstate_ps2.c,9312,yes,
+Libraries/X/src/xsimple_ps2.c,2672,yes,
+Libraries/X/src/xsprite_ps2.c,3896,no,.rodata: 50 of 50 words differ; .text: 242 of 978 words differ
+Libraries/X/src/xtex_ps2.c,6120,no,.rodata: 49 of 412 words differ; .text: 8 of 1532 words differ
+Libraries/X/src/xvideo_ps2.c,6656,yes,
+XG4/CODE/MAIN/src/DebugFrontEnd.c,9352,no,.rodata: 85 of 340 words differ; .sdata: overlaps another file; .text: 5 of 2350 words differ
+XG4/CODE/MAIN/src/DebugInfo.c,24096,no,.rodata: 107 of 768 words differ; .text: 23 of 6058 words differ
+XG4/CODE/MAIN/src/Player.c,3656,no,.rodata: 67 of 104 words differ; .text: 6 of 920 words differ
+XG4/CODE/MAIN/src/Replay.c,1756,yes,
+XG4/CODE/MAIN/src/ScriptExec.c,1288,yes,
+XG4/CODE/MAIN/src/XAI.c,33700,no,.rodata: 32 of 294 words differ; .sdata: 15 of 52 words differ; .text: 48 of 8478 words differ
+XG4/CODE/MAIN/src/XG4Camera.c,10832,no,.rodata: 110 of 128 words differ; .sdata: 6 of 8 words differ; .text: 1012 of 2732 words differ
+XG4/CODE/MAIN/src/camera.c,13076,no,.rodata: 60 of 114 words differ; .sdata: overlaps another file; .text: 16 of 3302 words differ
+XG4/CODE/MAIN/src/cloth.c,10836,no,1 functions are not in its object
+XG4/CODE/MAIN/src/controls.c,8260,yes,
+XG4/CODE/MAIN/src/cycle.c,25844,no,.rodata: 82 of 354 words differ; .sdata: overlaps another file; .text: 604 of 6488 words differ
+XG4/CODE/MAIN/src/demopause.c,2212,no,.rodata: 73 of 116 words differ; .sdata: 6 of 8 words differ; .text: 4 of 558 words differ
+XG4/CODE/MAIN/src/destruct.c,3800,no,.rodata: 86 of 116 words differ; .text: 2 of 958 words differ
+XG4/CODE/MAIN/src/dynlighting.c,5208,no,.rodata: 86 of 130 words differ; .text: 2 of 1310 words differ
+XG4/CODE/MAIN/src/frontend.c,5696,no,.rodata: 50 of 302 words differ; .sdata: overlaps another file; .text: 3 of 1434 words differ
+XG4/CODE/MAIN/src/game.c,4820,no,.rodata: 165 of 396 words differ; .sdata: overlaps another file; .text: 22 of 1216 words differ
+XG4/CODE/MAIN/src/hud.c,4208,no,.rodata: 86 of 102 words differ
+XG4/CODE/MAIN/src/intro.c,1152,no,.text: 2 of 290 words differ
+XG4/CODE/MAIN/src/items.c,4636,yes,
+XG4/CODE/MAIN/src/level.c,3984,no,.rodata: 94 of 272 words differ; .text: 290 of 1002 words differ
+XG4/CODE/MAIN/src/main.c,752,no,.text: 2 of 190 words differ
+XG4/CODE/MAIN/src/physics.c,23092,no,.bss: overlaps another file; .rodata: 60 of 430 words differ; .sdata: overlaps another file; .text: 820 of 5802 words differ
+XG4/CODE/MAIN/src/pickup.c,4080,no,.rodata: 86 of 104 words differ; .text: 2 of 1030 words differ
+XG4/CODE/MAIN/src/platform_ps2.c,1752,no,.rodata: 32 of 284 words differ
+XG4/CODE/MAIN/src/racelogic.c,2876,no,.rodata: 85 of 126 words differ
+XG4/CODE/MAIN/src/sound.c,23572,no,.data: 7 of 18 words differ; .rodata: 176 of 272 words differ; .sdata: overlaps another file; .text: 25 of 5920 words differ
+XG4/CODE/MAIN/src/triggers.c,884,no,.rodata: 86 of 104 words differ; .sdata: overlaps another file
+XG4/CODE/MAIN/src/uassert_ps2.c,272,yes,
+XG4/CODE/MAIN/src/vcontrol.c,5312,no,.rodata: 25 of 112 words differ; .text: 4 of 1342 words differ
+XG4/CODE/MAIN/src/veffect.c,83072,no,.rodata: 287 of 360 words differ; .text: 770 of 20822 words differ
+XG4/CODE/MAIN/src/vpt.c,6756,no,1 functions are not in its object
+XG4/CODE/MAIN/src/weapon.c,53488,no,.rodata: 109 of 464 words differ; .text: 83 of 13420 words differ
+XG4/CODE/MAIN/src/weaponsub.c,28608,no,.rodata: 274 of 316 words differ; .text: 246 of 7182 words differ
+XG4/CODE/WorldRender/src/worldboids.c,13712,no,.rodata: 87 of 134 words differ; .text: 4 of 3438 words differ
+XG4/CODE/WorldRender/src/worldcull.c,4688,no,.rodata: 87 of 160 words differ; .text: 10 of 1184 words differ
+XG4/CODE/WorldRender/src/worldobjanim.c,196,no,.rodata: its place is not known
+XG4/CODE/WorldRender/src/worldrender.c,9108,no,.rodata: 87 of 304 words differ; .text: 2 of 2294 words differ
+XG4/CODE/WorldRender/src/worldshadow.c,13356,no,.rodata: 87 of 358 words differ; .text: 76 of 3360 words differ
+XG4/CODE/WorldRender/src/worldsort.c,3732,no,.rodata: 32 of 268 words differ
+XG4/CODE/WorldRender/src/worldsplineanim.c,8796,no,.rodata: 32 of 254 words differ; .text: 4 of 2218 words differ
+XG4/CODE/XG4Col/src/ColX_OLD.c,25560,no,.text: 87 of 6414 words differ
+XG4/CODE/XG4Col/src/XG4ColWorld.c,8108,no,.sdata: 4 of 6 words differ; .text: 17 of 2038 words differ
