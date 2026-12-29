@@ -99,7 +99,7 @@ the same static variables. It must also pass the [match] rules (`rules`); until 
 
 <!-- status:figures -->2,239 of 2,250 functions matched (99.51%), 949,964 of 970,160 bytes (97.92%).
 
-<!-- linked:figures -->Linked: 39 of 101 files, 201,576 of 970,160 bytes (20.78%), come out of the linker as they are in the original, with their constants and variables. [`config/linked.csv`](config/linked.csv) says why the others don't yet: a function is open, or variables stand in another order. `python tools/link.py --write` repeats it, after `tools/compare.py`. What this project doesn't have is known to the linker only by its address.
+<!-- linked:figures -->Linked: 43 of 101 files, 220,724 of 970,160 bytes (22.75%), come out of the linker as they are in the original, with their constants and variables. [`config/linked.csv`](config/linked.csv) says why the others don't yet: a function is open, or variables stand in another order. `python tools/link.py --write` repeats it, after `tools/compare.py`. What this project doesn't have is known to the linker only by its address.
 
 </details>
 <details>
