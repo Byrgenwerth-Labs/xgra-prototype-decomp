@@ -1,12 +1,12 @@
 """named.py [--write] [FILE...]: compile named/ and compare it with the original, function by function
 
 named/ has code that is compared by the names of its functions alone: libraries, and files of the game that were
-compiled without debug info. config/named.json says how each folder of it was compiled, and
-config/named.csv lists the functions. A function matches when all its instructions are the original's and everything it
+compiled without debug info. config/named.json says how each folder or file of it was compiled, and
+config/named.csv lists the functions, with the per cent of the instructions that are right where one still differs. A function matches when all its instructions are the original's and everything it
 refers to is the same: the same functions and variables by name, the same constants by their contents, and each variable
 without a name always at one address. --write brings the files' names and the results in config/named.csv up to date.
 The compilers are where config/toolchain.json or HH_COMPILERS says; on Windows they are started in WSL."""
-import collections, csv, io, json, os, re, shlex, struct, subprocess, sys, tarfile
+import collections, csv, difflib, io, json, os, re, shlex, struct, subprocess, sys, tarfile
 
 import link
 from link import CALL, GPREL, HIGH, LITERAL, LOW, NOBITS, ROOT, WORD, signed
@@ -28,14 +28,14 @@ def compile_all(units):
         parts = json.load(f)
     buffer, lines = io.BytesIO(), []
     with tarfile.open(fileobj=buffer, mode='w', format=tarfile.USTAR_FORMAT) as tar:
-        for name in units + [n for folder in ('include', 'src', 'named') for n in files_below(folder, ('.h', '.inl'))]:
+        for name in units + [n for folder in ('include', 'src', 'named') for n in files_below(folder, ('.h', '.inl', '.def', '.s'))]:
             with open(os.path.join(ROOT, name), 'rb') as f:
                 text = f.read().replace(b'\r\n', b'\n')
             info = tarfile.TarInfo(name)
             info.size = len(text)
             tar.addfile(info, io.BytesIO(text))
     for unit in units:
-        p = next(p for p in parts if unit.startswith('named/' + p['folder']))
+        p = next(p for p in parts if (unit in p['files'] if 'files' in p else unit.startswith('named/' + p['folder'])))
         plus = not unit.endswith('.c') or p.get('language') == 'c++'
         defines = [x for x in p['cflags'].split() if x[:2] in ('-D', '-U')]
         flags = [x for x in p['cflags'].split() if x[:2] not in ('-D', '-U')]
@@ -147,6 +147,18 @@ class Comparison:
                 wrong.append(at)
         return wrong
 
+    def right(self, name, address, size, wrong):
+        """Per cent of the instructions that are right. With another length: those that both have in the same order, without
+        looking at addresses and constants"""
+        if wrong is not None:
+            return 100 * (1 - len(wrong) / (size // 4))
+        n, start, length = self.functions[name]
+        plain = lambda w: w >> 26 if w >> 26 in (2, 3) else w >> 16 if w >> 26 not in (0, 0x1C) else w
+        ours, theirs = ([plain(w) for w, in struct.iter_unpack('<I', code)] for code in (
+            self.o.contents(self.o.sections[n])[start:start + length // 4 * 4], self.original.read(address, size // 4 * 4)))
+        same = sum(b.size for b in difflib.SequenceMatcher(None, ours, theirs, False).get_matching_blocks())
+        return 100 * same / max(len(ours), len(theirs))
+
 
 def main():
     exe = 'SLUS_205.68'                                               # a project without config/game.json
@@ -176,13 +188,14 @@ def main():
             continue
         wrong = comparisons[where[0]].differences(r['name'], int(r['address'], 16), int(r['size']))
         r['file'], r['state'] = where[0], 'match' if wrong == [] else 'differs'
+        r['right'] = '' if wrong == [] else f"{min(99.9, comparisons[where[0]].right(r['name'], int(r['address'], 16), int(r['size']), wrong)):.1f}"
         done, matched = done + 1, matched + (wrong == [])
         if wrong != []:
             print(f"  differs  {r['name']} ({where[0]}): " + ('another length' if wrong is None else f"{len(wrong)} of {int(r['size']) // 4} instructions, the first at +{wrong[0]:#x}"))
     print(f"{matched} of {done if wanted else len(rows)} functions match, {sum(int(r['size']) for r in rows if r['state'] == 'match'):,} of {sum(int(r['size']) for r in rows):,} bytes")
     if '--write' in sys.argv and not wanted:
         with open(LIST, 'w', encoding='utf-8', newline='') as f:
-            w = csv.DictWriter(f, ['address', 'size', 'name', 'file', 'state'], lineterminator='\n')
+            w = csv.DictWriter(f, ['address', 'size', 'name', 'file', 'state', 'right'], restval='', lineterminator='\n')
             w.writeheader()
             w.writerows(rows)
     return 0 if matched == (done if wanted else len(rows)) else 1
