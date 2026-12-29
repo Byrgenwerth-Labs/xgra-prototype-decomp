@@ -60,61 +60,6 @@ address,size,name,file,what
 0x00168760,504,sceCdDiskReady,,"Sony, C library, GCC"
 0x00168958,196,sceCdMmode,,"Sony, C library, GCC"
 0x00168A20,152,sceCdGetDiskType,,"Sony, C library, GCC"
-0x00171458,164,Mat33_Det,Spline.cpp,the studio's own
-0x00171500,92,SplineGetPos,Spline.cpp,the studio's own
-0x00171560,724,SplineGetPosVel,Spline.cpp,the studio's own
-0x00171838,300,SplineAdvancePos,Spline.cpp,the studio's own
-0x00171968,392,SplineGetKnotLength,Spline.cpp,the studio's own
-0x00171AF0,764,SplineGetLength,Spline.cpp,the studio's own
-0x00171DF0,392,SplineGetKnotNoFromPos,Spline.cpp,the studio's own
-0x00171F78,1720,SplinePosAt,Spline.cpp,the studio's own
-0x00172630,124,Vec3_Len,Spline.cpp,the studio's own
-0x001726B0,164,Math_Sqrt,Spline.cpp,the studio's own
-0x00172800,164,Mat33_Det,Bezier.cpp,the studio's own
-0x001728A8,720,BCGetVertex,Bezier.cpp,the studio's own
-0x00172B78,648,BCGetVertexVel,Bezier.cpp,the studio's own
-0x00172E00,1388,BCSubDivide,Bezier.cpp,the studio's own
-0x00173370,1328,BCSubDivide2,Bezier.cpp,the studio's own
-0x001738A0,1996,BCCalculateEx,Bezier.cpp,the studio's own
-0x00174070,248,BCGetLength,Bezier.cpp,the studio's own
-0x00174168,92,BCCalculate,Bezier.cpp,the studio's own
-0x001741C8,108,BCAdvanceDistance,Bezier.cpp,the studio's own
-0x00174238,452,BPGetVertex,Bezier.cpp,the studio's own
-0x00174400,492,CalcBlendCoefs__FfPfT1,Bezier.cpp,the studio's own
-0x001745F0,216,BPCalculate,Bezier.cpp,the studio's own
-0x001746C8,1748,BPCalculateEx,Bezier.cpp,the studio's own
-0x00174DA0,108,Vec3_Sub,Bezier.cpp,the studio's own
-0x00174E10,124,Vec3_Len,Bezier.cpp,the studio's own
-0x00174E90,164,Math_Sqrt,Bezier.cpp,the studio's own
-0x00198528,348,uncompress,Uncompr.C,zlib
-0x00198688,204,inflateReset,Inflate.C,zlib
-0x00198758,204,inflateEnd,Inflate.C,zlib
-0x00198828,572,inflateInit2_,Inflate.C,zlib
-0x00198A68,92,inflateInit_,Inflate.C,zlib
-0x00198AC8,2500,inflate,Inflate.C,zlib
-0x00199490,328,inflateSetDictionary,Inflate.C,zlib
-0x001995D8,572,inflateSync,Inflate.C,zlib
-0x00199818,148,inflateSyncPoint,Inflate.C,zlib
-0x001998B0,312,inflate_blocks_reset,Infblock.C,zlib
-0x001999E8,404,inflate_blocks_new,Infblock.C,zlib
-0x00199B80,7368,inflate_blocks,Infblock.C,zlib
-0x0019B848,172,inflate_blocks_free,Infblock.C,zlib
-0x0019B8F8,112,inflate_set_dictionary,Infblock.C,zlib
-0x0019B968,64,inflate_blocks_sync_point,Infblock.C,zlib
-0x0019B9A8,1068,adler32,Adler32.C,zlib
-0x0019BDD8,44,zlibVersion,Zutil.C,zlib
-0x0019BE08,84,zError,Zutil.C,zlib
-0x0019BE60,136,zcalloc,Zutil.C,zlib
-0x0019BEE8,104,zcfree,Zutil.C,zlib
-0x0019BF50,748,inflate_flush,Infutil.C,zlib
-0x0019C240,2336,huft_build,Inftrees.C,zlib
-0x0019CB60,332,inflate_trees_bits,Inftrees.C,zlib
-0x0019CCB0,716,inflate_trees_dynamic,Inftrees.C,zlib
-0x0019CF80,120,inflate_trees_fixed,Inftrees.C,zlib
-0x0019CFF8,180,inflate_codes_new,Infcodes.C,zlib
-0x0019D0B0,5108,inflate_codes,Infcodes.C,zlib
-0x0019E4A8,76,inflate_codes_free,Infcodes.C,zlib
-0x0019E4F8,2856,inflate_fast,Inffast.C,zlib
 0x001FB5C8,8,snDebugInit,,"Sony, C library, GCC"
 0x001FB5D0,12,snIsDebuggerRunning,,"Sony, C library, GCC"
 0x001FB5E0,160,sceGsResetPath,,"Sony, C library, GCC"

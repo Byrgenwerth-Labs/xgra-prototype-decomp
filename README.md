@@ -109,13 +109,13 @@ The map and the figures count the code that this project decompiles: 970,160 of 
 
 | What | Functions | Bytes | |
 |---|---|---|---|
-| **The studio's own:** `Spline.cpp` and `Bezier.cpp` of `Libraries/MATHS` | 26 | 14,832 | **not decompiled**; the only C++ files |
 | Libraries that come with the tools: Sony's, the C library, GCC's | 880 | 177,300 | part of every PS2 game |
-| zlib | 29 | 27,308 | public source |
 | Logitech's library for steering wheels | 22 | 3,740 | Logitech's |
 | Without a name: the space between functions, and small pieces of the libraries |  | 6,776 |  |
 
 The programs for the vector units, 42,944 bytes, are here: 1 file in [`vu/`](vu), in the language of Sony's assembler. `python tools/vu.py check orig/SLES_000.00 vu` compares them with the original, and all are identical. The figures don't count them.
+
+More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: zlib 1.1.3, and `Spline.cpp` and `Bezier.cpp` of `Libraries/MATHS`. All 55 functions, 42,140 bytes, match, with everything they refer to: `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists them. The figures don't count them. zlib is other people's work under its own licence, which stands in its files.
 
 [`config/left_out.csv`](config/left_out.csv) names every function of it.
 
@@ -129,7 +129,7 @@ The programs for the vector units, 42,944 bytes, are here: 1 file in [`vu/`](vu)
 The headers with inline functions are recorded in several spellings; here they have small letters. An `#include` keeps the original's spelling, because the assert texts contain it, and
 `tools/cc.sh` makes them all work.
 
-**Left out:** zlib, which is public source, and the two C++ files of MATHS (`Spline.cpp`, `Bezier.cpp`, 26 functions). Sony's, Logitech's and the C library have no debug info.
+**In `named/`:** zlib and the two C++ files of MATHS (`Spline.cpp`, `Bezier.cpp`). Sony's, Logitech's and the C library have no debug info and are left out.
 `tools/game.h` and the top of `tools/stabs.py` decide this.
 
 </details>
