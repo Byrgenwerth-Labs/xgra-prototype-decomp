@@ -101,6 +101,23 @@ the same static variables. It must also pass the [match] rules (`rules`); until 
 
 </details>
 <details>
+<summary><b>What is missing</b></summary>
+
+The map and the figures count the code that this project decompiles: 970,160 of the 1,243,060 bytes of code in the executable (78%). The rest isn't here:
+
+| What | Functions | Bytes | |
+|---|---|---|---|
+| **The studio's own:** `Spline.cpp` and `Bezier.cpp` of `Libraries/MATHS` | 26 | 14,832 | **not decompiled**; the only C++ files |
+| Libraries that come with the tools: Sony's, the C library, GCC's | 880 | 177,300 | part of every PS2 game |
+| zlib | 29 | 27,308 | public source |
+| Logitech's library for steering wheels | 22 | 3,740 | Logitech's |
+| Programs for the vector units |  | 42,944 | **not decompiled**; not C |
+| Without a name: the space between functions, and small pieces of the libraries |  | 6,776 |  |
+
+[`config/left_out.csv`](config/left_out.csv) names every function of it.
+
+</details>
+<details>
 <summary><b>Which files</b></summary>
 
 `src/` is the original's `X:/Dev/`: `XG4/CODE/MAIN/src/camera.c`, `Libraries/MATHS/inc/vecmat.h`. The files keep the spelling of the debug info, except that `Res.C` and four others are `.c` here.
